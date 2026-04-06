@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects — Mesum Abbas</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="cursor"></div>
+  <div class="cursor-ring"></div>
+
+  <div class="mobile-menu">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="experience.html">Experience</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <nav>
+    <a href="index.html" class="nav-logo">M<span>.</span>ABBAS</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="experience.html">Experience</a></li>
+      <li><a href="projects.html" class="active">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a href="contact.html" class="nav-cta">Hire Me</a>
+    <button class="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Banner -->
+  <div class="page-banner page" data-title="WORK">
+    <div class="banner-tag">Portfolio</div>
+    <h1 class="banner-title">PROJECTS</h1>
+  </div>
+
+  <!-- Filter Bar -->
+  <div style="background:var(--dark);border-bottom:1px solid var(--border);padding:1rem 6rem;display:flex;gap:1rem;flex-wrap:wrap;" id="filterBar">
+    <button class="filter-btn active" data-filter="all" onclick="filterProjects(this,'all')">All</button>
+    <button class="filter-btn" data-filter="design" onclick="filterProjects(this,'design')">Graphic Design</button>
+    <button class="filter-btn" data-filter="video" onclick="filterProjects(this,'video')">Video</button>
+    <button class="filter-btn" data-filter="marketing" onclick="filterProjects(this,'marketing')">Marketing</button>
+    <button class="filter-btn" data-filter="web" onclick="filterProjects(this,'web')">Web</button>
+  </div>
+
+  <style>
+    .filter-btn {
+      font-family: 'Space Mono', monospace;
+      font-size: 0.6rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      padding: 0.5rem 1rem;
+      background: transparent;
+      color: var(--grey);
+      border: 1px solid var(--border);
+      cursor: pointer;
+      transition: all 0.3s;
+    }
+    .filter-btn:hover, .filter-btn.active {
+      border-color: var(--red);
+      color: var(--red);
+    }
+    .project-card[data-cat].hidden {
+      display: none;
+    }
+  </style>
+
+  <section class="section">
+    <div class="projects-grid">
+
+      <!-- Project 1 -->
+      <div class="project-card fade-in" data-cat="marketing design">
+        <div class="project-number">01</div>
+        <div class="project-icon">🚀</div>
+        <div class="project-type">Freelance · Fiverr & Upwork</div>
+        <div class="project-title">Platform Profile Optimization</div>
+        <p class="project-desc">
+          Developed and executed a comprehensive optimization strategy for Fiverr and Upwork profiles. Created eye-catching gig thumbnails, portfolio samples, and keyword-rich descriptions that dramatically increased platform visibility and order conversion rates.
+        </p>
+        <div style="display:flex;gap:1.5rem;margin-bottom:1.5rem;">
+          <div>
+            <div style="font-family:'Bebas Neue',sans-serif;font-size:2rem;color:var(--red);">40%</div>
+            <div style="font-family:'Space Mono',monospace;font-size:0.55rem;letter-spacing:1px;color:var(--grey);">Views Increase</div>
+          </div>
+          <div>
+            <div style="font-family:'Bebas Neue',sans-serif;font-size:2rem;color:var(--red);">25%</div>
+            <div style="font-family:'Space Mono',monospace;font-size:0.55rem;letter-spacing:1px;color:var(--grey);">More Orders</div>
+          </div>
+          <div>
+            <div style="font-family:'Bebas Neue',sans-serif;font-size:2rem;color:var(--red);">50%</div>
+            <div style="font-family:'Space Mono',monospace;font-size:0.55rem;letter-spacing:1px;color:var(--grey);">Revenue Boost</div>
+          </div>
+        </div>
+        <div class="project-tags">
+          <span class="project-tag">Canva</span>
+          <span class="project-tag">Photoshop</span>
+          <span class="project-tag">Content Writing</span>
+          <span class="project-tag">SEO</span>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="project-card fade-in" data-cat="video">
+        <div class="project-number">02</div>
+        <div class="project-icon">🎬</div>
+        <div class="project-type">Video Production · YouTube</div>
+        <div class="project-title">YouTube Content Creation & Editing</div>
+        <p class="project-desc">
+          End-to-end video production for YouTube channels — from raw footage editing to polished final delivery. Designed visually compelling thumbnails and crafted attention-grabbing titles that improved click-through rates and overall channel performance.
+        </p>
+        <div style="display:flex;gap:1.5rem;margin-bottom:1.5rem;">
+          <div>
+            <div style="font-family:'Bebas Neue',sans-serif;font-size:2rem;color:var(--red);">20%</div>
+            <div style="font-family:'Space Mono',monospace;font-size:0.55rem;letter-spacing:1px;color:var(--grey);">Views Growth</div>
+          </div>
+          <div>
+            <div style="font-family:'Bebas Neue',sans-serif;font-size:2rem;color:var(--red);">↑</div>
+            <div style="font-family:'Space Mono',monospace;font-size:0.55rem;letter-spacing:1px;color:var(--grey);">Engagement</div>
+          </div>
+        </div>
+        <div class="project-tags">
+          <span class="project-tag">Premiere Pro</span>
+          <span class="project-tag">CapCut</span>
+          <span class="project-tag">Thumbnail Design</span>
+          <span class="project-tag">Color Grading</span>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="project-card fade-in" data-cat="web design">
+        <div class="project-number">03</div>
+        <div class="project-icon">🌐</div>
+        <div class="project-type">Web Design · WordPress</div>
+        <div class="project-title">Golden Adventures Website</div>
+        <p class="project-desc">
+          Designed and developed a full-featured WordPress website for Golden Adventures tourism company. Built with custom visual designs, responsive layouts, and integrated SEO strategies to drive organic traffic and improve discoverability in search engines.
+        </p>
+        <div style="display:flex;gap:1.5rem;margin-bottom:1.5rem;">
+          <div>
+            <div style="font-family:'Bebas Neue',sans-serif;font-size:2rem;color:var(--red);">30%</div>
+            <div style="font-family:'Space Mono',monospace;font-size:0.55rem;letter-spacing:1px;color:var(--grey);">Traffic Boost</div>
+          </div>
+          <div>
+            <div style="font-family:'Bebas Neue',sans-serif;font-size:2rem;color:var(--red);">25%</div>
+            <div style="font-family:'Space Mono',monospace;font-size:0.55rem;letter-spacing:1px;color:var(--grey);">Engagement Up</div>
+          </div>
+        </div>
+        <div class="project-tags">
+          <span class="project-tag">WordPress</span>
+          <span class="project-tag">SEO</span>
+          <span class="project-tag">Photoshop</span>
+          <span class="project-tag">Illustrator</span>
+        </div>
+      </div>
+
+      <!-- Project 4 -->
+      <div class="project-card fade-in" data-cat="marketing">
+        <div class="project-number">04</div>
+        <div class="project-icon">📈</div>
+        <div class="project-type">Digital Marketing · TechFusion</div>
+        <div class="project-title">Social Media Growth Campaign</div>
+        <p class="project-desc">
+          Developed and executed a comprehensive social media strategy for TechFusion, combining data-driven targeting with creative content. Built an editorial calendar, designed graphics, and wrote compelling copy that rapidly grew their audience.
+        </p>
+        <div style="display:flex;gap:1.5rem;margin-bottom:1.5rem;">
+          <div>
+            <div style="font-family:'Bebas Neue',sans-serif;font-size:2rem;color:var(--red);">50%</div>
+            <div style="font-family:'Space Mono',monospace;font-size:0.55rem;letter-spacing:1px;color:var(--grey);">Follower Growth</div>
+          </div>
+          <div>
+            <div style="font-family:'Bebas Neue',sans-serif;font-size:2rem;color:var(--red);">25%</div>
+            <div style="font-family:'Space Mono',monospace;font-size:0.55rem;letter-spacing:1px;color:var(--grey);">Engagement</div>
+          </div>
+        </div>
+        <div class="project-tags">
+          <span class="project-tag">Social Media</span>
+          <span class="project-tag">Content Strategy</span>
+          <span class="project-tag">Analytics</span>
+          <span class="project-tag">Canva</span>
+        </div>
+      </div>
+
+      <!-- Project 5 -->
+      <div class="project-card fade-in" data-cat="design">
+        <div class="project-number">05</div>
+        <div class="project-icon">🎨</div>
+        <div class="project-type">Brand Identity · GenCodeLabs</div>
+        <div class="project-title">Client Brand Design & Marketing Materials</div>
+        <p class="project-desc">
+          Delivered complete brand identity packages for GenCodeLabs clients — logo design, social media templates, and marketing materials. Each project maintained visual consistency while expressing each brand's unique personality.
+        </p>
+        <div style="display:flex;gap:1.5rem;margin-bottom:1.5rem;">
+          <div>
+            <div style="font-family:'Bebas Neue',sans-serif;font-size:2rem;color:var(--red);">95%</div>
+            <div style="font-family:'Space Mono',monospace;font-size:0.55rem;letter-spacing:1px;color:var(--grey);">Satisfaction Rate</div>
+          </div>
+        </div>
+        <div class="project-tags">
+          <span class="project-tag">Photoshop</span>
+          <span class="project-tag">Illustrator</span>
+          <span class="project-tag">Logo Design</span>
+          <span class="project-tag">Brand Identity</span>
+        </div>
+      </div>
+
+      <!-- Project 6 -->
+      <div class="project-card fade-in" data-cat="marketing">
+        <div class="project-number">06</div>
+        <div class="project-icon">💼</div>
+        <div class="project-type">Digital Marketing · SairowSolutionsGB</div>
+        <div class="project-title">Multi-Channel Marketing Strategy</div>
+        <p class="project-desc">
+          Led digital marketing efforts at SairowSolutionsGB, implementing multi-channel strategies across social media, SEO, and content. Tracked KPIs, generated performance reports, and continuously refined campaigns based on data insights.
+        </p>
+        <div style="display:flex;gap:1.5rem;margin-bottom:1.5rem;">
+          <div>
+            <div style="font-family:'Bebas Neue',sans-serif;font-size:2rem;color:var(--red);">15%</div>
+            <div style="font-family:'Space Mono',monospace;font-size:0.55rem;letter-spacing:1px;color:var(--grey);">Traffic Increase</div>
+          </div>
+          <div>
+            <div style="font-family:'Bebas Neue',sans-serif;font-size:2rem;color:var(--red);">10%</div>
+            <div style="font-family:'Space Mono',monospace;font-size:0.55rem;letter-spacing:1px;color:var(--grey);">Sales Growth</div>
+          </div>
+        </div>
+        <div class="project-tags">
+          <span class="project-tag">SEO</span>
+          <span class="project-tag">Analytics</span>
+          <span class="project-tag">Content</span>
+          <span class="project-tag">Reporting</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section style="background:var(--dark);border-top:1px solid var(--border);padding:4rem 6rem;text-align:center;" class="fade-in">
+    <div style="font-family:'Space Mono',monospace;font-size:0.65rem;letter-spacing:3px;text-transform:uppercase;color:var(--red);margin-bottom:1rem;">Have a project in mind?</div>
+    <div style="font-family:'Bebas Neue',sans-serif;font-size:clamp(2rem,4vw,3.5rem);letter-spacing:3px;margin-bottom:2rem;">LET'S CREATE SOMETHING GREAT</div>
+    <a href="contact.html" class="btn-primary"><span>Start a Project</span></a>
+  </section>
+
+  <footer>
+    <div class="footer-logo">M<span>.</span>ABBAS</div>
+    <span class="footer-copy">© 2026 Mesum Abbas. All rights reserved.</span>
+    <ul class="footer-links">
+      <li><a href="about.html">About</a></li>
+      <li><a href="experience.html">Experience</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    function filterProjects(btn, filter) {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      document.querySelectorAll('.project-card[data-cat]').forEach(card => {
+        if (filter === 'all' || card.dataset.cat.includes(filter)) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    }
+  </script>
+</body>
+</html>
